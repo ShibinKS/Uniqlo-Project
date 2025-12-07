@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-07T14:49:27 IST" name="Default suite" finished-at="2025-12-07T14:50:46 IST" duration-ms="78201">
+    <groups>
+    </groups>
+    <test started-at="2025-12-07T14:49:27 IST" name="Default test" finished-at="2025-12-07T14:50:46 IST" duration-ms="78201">
+      <class name="testpkg.TCUniqlo">
+        <test-method is-config="true" signature="ExtentReports()[pri:0, instance:testpkg.TCUniqlo@1fa121e2]" started-at="2025-12-07T14:49:27 IST" name="ExtentReports" finished-at="2025-12-07T14:49:28 IST" duration-ms="191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ExtentReports -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkg.TCUniqlo@1fa121e2]" started-at="2025-12-07T14:49:28 IST" name="setUp" finished-at="2025-12-07T14:49:34 IST" duration-ms="6209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startTest(java.lang.reflect.Method)[pri:0, instance:testpkg.TCUniqlo@1fa121e2]" started-at="2025-12-07T14:49:34 IST" name="startTest" finished-at="2025-12-07T14:49:34 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.TCUniqlo.testing() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method signature="testing()[pri:0, instance:testpkg.TCUniqlo@1fa121e2]" started-at="2025-12-07T14:49:34 IST" name="testing" finished-at="2025-12-07T14:50:45 IST" duration-ms="71503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testing -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:testpkg.TCUniqlo@1fa121e2]" started-at="2025-12-07T14:50:45 IST" name="browserClose" finished-at="2025-12-07T14:50:45 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testing status=SUCCESS method=TCUniqlo.testing()[pri:0, instance:testpkg.TCUniqlo@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpkg.TCUniqlo@1fa121e2]" started-at="2025-12-07T14:50:45 IST" name="tearDown" finished-at="2025-12-07T14:50:46 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testpkg.TCUniqlo -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
